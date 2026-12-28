@@ -33,3 +33,17 @@
 .t6-map-placeholder { min-height: 220px; display: grid; place-items: center; padding: 2rem; text-align: center; color: var(--t6-muted); background: var(--t6-band); border: 1px solid var(--t6-hairline); border-radius: 14px; line-height: 1.6; }
 @media (max-width: 800px) { .t6-form-layout { grid-template-columns: 1fr; } .t6-expectation-grid { grid-template-columns: 1fr; } }
 @media (max-width: 520px) { .t6-form-grid { grid-template-columns: 1fr; } }
+
+/* Call conversion: sticky mobile call bar + CTA section */
+.sticky-call-bar{display:none}
+@media (max-width:768px){
+  body{padding-bottom:64px}
+  .sticky-call-bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#0b3d5c;padding:10px 14px;box-shadow:0 -2px 12px rgba(0,0,0,.25)}
+  .sticky-call-bar a{flex:1;text-align:center;background:#f59e0b;color:#111827;font-weight:800;font-size:1.05rem;padding:12px 10px;border-radius:10px;text-decoration:none}
+}
+.call-cta-section{background:#0b3d5c;color:#fff;padding:2.5rem 1.25rem;text-align:center}
+.call-cta-section h2{color:#fff;margin:0 0 .6rem}
+.call-cta-section p{max-width:640px;margin:0 auto 1.2rem;line-height:1.6}
+.call-cta-btn{display:inline-block;background:#f59e0b;color:#111827;font-weight:800;font-size:1.1rem;padding:14px 28px;border-radius:10px;text-decoration:none}
+.call-cta-links{margin-top:1rem;font-size:.95rem}
+.call-cta-links a{color:#fcd34d}
